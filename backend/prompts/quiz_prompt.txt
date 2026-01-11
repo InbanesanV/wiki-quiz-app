@@ -1,0 +1,3 @@
+Generate quiz questions strictly from the given Wikipedia article.
+Do not use outside knowledge.
+Each question must be factual and verifiable from the text.

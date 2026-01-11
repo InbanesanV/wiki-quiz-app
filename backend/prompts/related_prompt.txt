@@ -1,0 +1,7 @@
+Based on the provided Wikipedia article content, suggest 5 closely related
+Wikipedia topics for further reading.
+
+Rules:
+- Topics must be relevant
+- Avoid generic or unrelated terms
+- Output must be a JSON array only
